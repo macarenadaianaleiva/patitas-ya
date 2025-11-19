@@ -1,0 +1,28 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 350px;
+}
+
+.card h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.error {
+  color: red;
+  margin-bottom: 0.5rem;
+}
+
+.link {
+  color: var(--color-primary);
+  font-weight: 600;
+}
